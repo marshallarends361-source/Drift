@@ -1,0 +1,54 @@
+[
+  {
+    "friend_name": "Storm chaser arends",
+    "initiated_by": "6a34587ae0ccd572a3be623b",
+    "friend_id": "6a3751b186a38a7a9bb2f9dc",
+    "user_id": "6a34587ae0ccd572a3be623b",
+    "friend_avatar": "https://base44.app/api/apps/6a34559892580af25c3e6e1a/files/mp/public/6a34559892580af25c3e6e1a/ea42ffe08_OIP1.webp",
+    "status": "pending",
+    "id": "6a3751ebc6c2ae8095063491",
+    "created_date": "2026-06-21T02:52:27.173000",
+    "updated_date": "2026-06-21T02:52:27.173000",
+    "created_by_id": "6a34587ae0ccd572a3be623b",
+    "is_sample": false
+  },
+  {
+    "friend_name": "Storm chaser arends",
+    "initiated_by": "6a34587ae0ccd572a3be623b",
+    "friend_id": "6a34559892580af25c3e6e1b",
+    "user_id": "6a34587ae0ccd572a3be623b",
+    "friend_avatar": "https://base44.app/api/apps/6a34559892580af25c3e6e1a/files/mp/public/6a34559892580af25c3e6e1a/d0075f461_IMG_5061.jpeg",
+    "status": "accepted",
+    "id": "6a35e826e4a9e2fd4d339c5e",
+    "created_date": "2026-06-20T01:08:54.050000",
+    "updated_date": "2026-06-20T01:58:27.182000",
+    "created_by_id": "6a34587ae0ccd572a3be623b",
+    "is_sample": false
+  },
+  {
+    "friend_name": "Storm chaser arends",
+    "initiated_by": "6a34587ae0ccd572a3be623b",
+    "friend_id": "6a35c2478b7e6c2cbcc3ce04",
+    "user_id": "6a34587ae0ccd572a3be623b",
+    "friend_avatar": "https://base44.app/api/apps/6a34559892580af25c3e6e1a/files/mp/public/6a34559892580af25c3e6e1a/d0075f461_IMG_5061.jpeg",
+    "status": "pending",
+    "id": "6a35e7e88538e97d023adbab",
+    "created_date": "2026-06-20T01:07:52.974000",
+    "updated_date": "2026-06-20T01:07:52.974000",
+    "created_by_id": "6a34587ae0ccd572a3be623b",
+    "is_sample": false
+  },
+  {
+    "friend_name": "Storm chaser arends",
+    "initiated_by": "6a34587ae0ccd572a3be623b",
+    "friend_id": "6a35c0d29f9d4e53b647e8d9",
+    "user_id": "6a34587ae0ccd572a3be623b",
+    "friend_avatar": "https://base44.app/api/apps/6a34559892580af25c3e6e1a/files/mp/public/6a34559892580af25c3e6e1a/d0075f461_IMG_5061.jpeg",
+    "status": "pending",
+    "id": "6a35e7c5015f608541dcb6fd",
+    "created_date": "2026-06-20T01:07:17.196000",
+    "updated_date": "2026-06-20T01:07:17.196000",
+    "created_by_id": "6a34587ae0ccd572a3be623b",
+    "is_sample": false
+  }
+]

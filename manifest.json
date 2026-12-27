@@ -1,0 +1,19 @@
+{
+  "app": "Lightning",
+  "exported_at": "2026-12-27T02:26:07.986Z",
+  "exported_by": "marshallarends361@gmail.com",
+  "record_counts": {
+    "Profile": 0,
+    "Network": 8,
+    "Member": 5,
+    "Channel": 23,
+    "Message": 0,
+    "DirectMessage": 0,
+    "Friend": 4,
+    "Role": 0,
+    "Event": 0,
+    "Ban": 0,
+    "Badge": 0,
+    "User": 0
+  }
+}
